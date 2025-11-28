@@ -1,0 +1,74 @@
+/*------------title-css--------------------*/
+.title-heading {
+    color: #0d0d0d;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.7rem; 
+    font-weight: 600;
+    text-align: center;
+}
+
+.title-subheading {
+    color: #353535;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/*-----------container-css---------------*/
+.ContainerSpike {
+    display: flex;
+    border: 1px solid #cdcdcd;
+    border-radius: 8px;
+    background: #1d1d1d;
+    position: relative;
+    overflow: hidden;
+    align-items: flex-end;
+
+}
+
+.ContainerSpike img {
+    opacity: 0.7;
+    width: 100%;
+    position: absolute;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 2s ease-in-out;
+}
+
+.ContainerSpike img:hover {
+    transform: scale(1.2);
+}
+
+.ContainerSpike p {
+    padding-left: 0.69rem;
+    padding-bottom: 0.69rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Clash Display', sans-serif;
+    color: #fdfdfd;
+    position: absolute;
+}
+
+/*----------error, success and info types css----------------------*/
+.popup {
+    top: 100px;
+    gap: 0.62rem;
+    display: flex;
+    flex-direction: row;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid ;
+    position: fixed;
+    z-index: 999;
+}
+
+.popup p {
+    color: #fdfdfd;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 0.9rem;
+}
+
+.popup button {
+    color: #fdfdfd;
+    font-size: 0.9rem;
+}

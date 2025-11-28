@@ -1,0 +1,86 @@
+.navbar {
+    padding: 0.62rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: #fdfcfd;
+    justify-content: space-around;
+    font-family: 'Satoshi', sans-serif;
+}
+
+.start {
+    font-weight: 800;
+    color: #101010;
+    font-size: 1.5rem; /* -----change this --------*/
+}
+
+.nav-links {
+    gap: 0.8rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav-btn {
+    cursor: pointer;
+    color: #101010;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    background: none;
+    font-weight: 500;
+    font-family: 'Clash Display', sans-serif;
+}
+
+.nav-btn-submit {
+    cursor: pointer;
+    padding: 5px 8px;
+    color: #fdfcfd;
+    font-size: 1rem;
+    border: 2px solid #fa7315;
+    border-radius: 8px;
+    outline: none;
+    background: #fa7315;
+    font-weight: 500;
+    font-family: 'Clash Display', sans-serif;
+}
+
+.nav-btn-submit:hover {
+    background: #fc8b3a;
+    border: 2px solid #fc8b3a;
+}
+
+/*Menubar*/
+
+nav {
+    z-index: 99;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    box-sizing: border-box;
+}
+
+.menubar {
+    z-index: 999;
+    width: 100%;
+    display: flex;
+    padding: 0.62rem;
+    flex-direction: row;
+    align-items: center;
+    background: #fdfcfd;
+    box-sizing: border-box;
+    justify-content: space-between;
+    font-family: 'Satoshi', sans-serif;
+}
+
+.menu-links {
+    gap: 0.62rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background: #fdfcfd;
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,122 @@
+main {
+  padding-top: 50px;
+  box-sizing: border-box;
+}
+
+/* --- Form Container --- */
+.ideaForm {
+  width: 100%;
+  max-width: 550px;
+  padding: 2rem 1.2rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #ebebeb;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.269);
+  gap: 0.6rem;
+  transition: box-shadow .3s ease;
+}
+
+.ideaForm:hover {
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.425);
+}
+
+/* --- Labels --- */
+.input-label {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.4rem;
+  color: #2a2a2a;
+}
+
+/* --- Inputs / Select / Textarea --- */
+.input-text,
+.ideaForm select,
+.ideaForm textarea {
+  width: 100%;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.85rem;
+  padding: 0.75rem 0.9rem;
+  background: #fafafa;
+  border: 2px solid #d5d5d5;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+/* Focus Glow */
+.input-text:focus,
+.ideaForm select:focus,
+.ideaForm textarea:focus {
+  border-color: #fa7315;
+  box-shadow: 0 0 0 3px rgba(250, 115, 21, 0.25);
+  background: #fff;
+}
+
+/* --- Textarea --- */
+.ideaForm textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+/* --- File input --- */
+.ideaForm input[type="file"] {
+  padding: 0.7rem;
+  background: #fafafa;
+  border: 2px solid #d5d5d5;
+  border-radius: 10px;
+}
+
+/* --- Submit Button --- */
+.ideaForm button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background: #fa7315;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.ideaForm button:hover {
+  background: #e1640f;
+  transform: translateY(-2px);
+}
+
+.ideaForm button:active {
+  transform: scale(0.98);
+}
+
+/* --- Responsive --- */
+@media (max-width: 480px) {
+  .ideaForm {
+    padding: 1.5rem 1rem;
+  }
+
+  .input-text,
+  .ideaForm select,
+  .ideaForm textarea {
+    font-size: 0.8rem;
+    padding: 0.7rem;
+  }
+
+  .ideaForm button {
+    font-size: 0.9rem;
+  }
+}
+
+.copyright {
+    margin: 1rem;
+    font-family: 'Satoshi', sans-serif;
+    color: #2a2a2a;
+    font-size: 0.8rem;
+    text-align: center;
+}
